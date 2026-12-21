@@ -22,7 +22,7 @@ Otwórz `config.js` i uzupełnij:
 
 Bez aktywnego adresu koszyka przycisk pokazuje komunikat demonstracyjny i nie pobiera opłaty.
 
-## Dostarczenie PDF
+## Dostarczenie pliku PDF
 
 Pełny PDF nie znajduje się w katalogu strony ani repozytorium. Prześlij go do panelu platformy sprzedażowej jako produkt cyfrowy i skonfiguruj dostęp dopiero po potwierdzeniu płatności.
 
@@ -30,13 +30,17 @@ Pełny PDF nie znajduje się w katalogu strony ani repozytorium. Prześlij go do
 
 To statyczny projekt. Po połączeniu repozytorium z Netlify ustaw katalog publikacji na `.`. Plik `netlify.toml` zawiera odpowiednią konfigurację.
 
-## Zawartość
+## Zawartość repozytorium
 
-- `index.html` — strona i treści sprzedażowe;
-- `styles.css` — wygląd, responsywność i ograniczenie ruchu;
-- `script.js` — menu, animacje, komunikaty i przekierowanie do koszyka;
+- `index.html` — landing page i wszystkie treści sprzedażowe;
+- `styles.css` — wygląd, responsywność i ograniczenie ruchu dla `prefers-reduced-motion`;
+- `script.js` — menu mobilne, animacje, komunikaty i przekierowanie do koszyka;
 - `config.js` — konfiguracja ceny, koszyka i kontaktu;
-- `assets/` — lokalne grafiki i podglądy stron PDF;
-- `STRATEGIA.md` — analiza produktu i założenia komunikacji.
+- `assets/hero.svg` — wektorowa grafika główna;
+- `assets/cover.svg` — okładka produktu;
+- `assets/preview-*.svg` — demonstracyjne plansze prezentujące narzędzia z e-booka;
+- `assets/favicon.svg` — ikona strony;
+- `STRATEGIA.md` — analiza produktu, odbiorcy i założenia komunikacji;
+- `netlify.toml` — konfiguracja publikacji.
 
-**Uwaga:** pełny płatny e-book nie jest częścią publicznego repozytorium.
+Pełny płatny e-book nie jest częścią publicznego repozytorium. Podglądy SVG są ilustracjami demonstracyjnymi, a nie pełnym PDF.
